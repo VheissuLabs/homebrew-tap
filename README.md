@@ -26,3 +26,17 @@ gitdifferent` removes the app and keeps your licence, and `brew uninstall --zap`
 
 The cask is written by GitDifferent's release script, `scripts/publish.mjs`, when a release is
 published. Apple Silicon only, like the app.
+
+## Wahoo
+
+```sh
+brew install --cask vheissulabs/tap/wahoo
+```
+
+[Wahoo](https://github.com/VheissuLabs/Wahoo) tiles windows on native Spaces on Apple silicon
+and Intel Macs running macOS 14 or later. Open Wahoo from Applications, allow Accessibility
+and follow the [desktop setup guide](https://github.com/VheissuLabs/Wahoo#first-launch).
+
+Use `brew upgrade --cask wahoo` for updates and `brew uninstall --cask wahoo` to remove it.
+The portable configuration in `~/.config/wahoo/config.json` stays in place, including links
+to your dotfiles.
