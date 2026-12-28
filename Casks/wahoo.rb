@@ -1,6 +1,6 @@
 cask "wahoo" do
-  version "0.10.0"
-  sha256 "c5955034100caec45590e18f3caba4d50a38c9c38074327ba74ef825a49f812e"
+  version "0.10.1"
+  sha256 "d60c9690916371693fbf3da13bcdd65a6799a8c07527ee2c4428c77df0730d6a"
 
   url "https://github.com/VheissuLabs/Wahoo/releases/download/v#{version}/Wahoo-#{version}.dmg"
   name "Wahoo"
@@ -12,7 +12,7 @@ cask "wahoo" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "Wahoo.app"
 
