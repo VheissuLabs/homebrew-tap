@@ -1,6 +1,6 @@
 cask "wahoo" do
-  version "0.10.2"
-  sha256 "62a8277b0604b758912d6871f73613ddd176f710f3c26c5d22068303177bc9d0"
+  version "0.10.3"
+  sha256 "2d735dbf90ec3fb2f7080400374b507162644106a4a7060f71984c64281fa923"
 
   url "https://github.com/VheissuLabs/Wahoo/releases/download/v#{version}/Wahoo-#{version}.dmg"
   name "Wahoo"
