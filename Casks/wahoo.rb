@@ -1,6 +1,8 @@
+# frozen_string_literal: true
+
 cask "wahoo" do
-  version "0.11.0"
-  sha256 "552c2c3d488e3f8ea5ea4a594e101ad53038b6cd52e89cf442781a8728f4cf44"
+  version "0.12.0"
+  sha256 "d6ae72dbcb66f29b7dff34d6d151db2072a771f30b83acb813b4caef9aa9d140"
 
   url "https://github.com/VheissuLabs/Wahoo/releases/download/v#{version}/Wahoo-#{version}.dmg"
   name "Wahoo"
